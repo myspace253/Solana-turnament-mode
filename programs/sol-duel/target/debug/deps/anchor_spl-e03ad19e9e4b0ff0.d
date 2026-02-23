@@ -1,0 +1,10 @@
+/workspaces/Solana-turnament-mode/programs/sol-duel/target/debug/deps/anchor_spl-e03ad19e9e4b0ff0.d: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/associated_token.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/mint.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token_2022.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token_interface.rs
+
+/workspaces/Solana-turnament-mode/programs/sol-duel/target/debug/deps/libanchor_spl-e03ad19e9e4b0ff0.rmeta: /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/lib.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/associated_token.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/mint.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token_2022.rs /home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token_interface.rs
+
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/lib.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/associated_token.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/mint.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token_2022.rs:
+/home/codespace/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/anchor-spl-0.28.0/src/token_interface.rs:
