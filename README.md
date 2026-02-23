@@ -1,0 +1,2 @@
+# Solana-turnament-mode
+Devnet
